@@ -1,0 +1,27 @@
+.container {
+  min-height: 100vh;
+  background-color: #f4f7fb;
+  color: #222;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.6;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #1a56db;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #333;
+}
+
+p {
+  max-width: 600px;
+  font-size: 18px;
+}
